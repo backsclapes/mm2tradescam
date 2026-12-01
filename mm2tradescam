@@ -1,6 +1,6 @@
 -- НАСТРОЙКИ
-local userName = "ТВОЙ_ЮЗЕРНЕЙМ_РОБЛОКС" -- Сюда впиши свой ник
-local webHook = "ТВОЯ_ССЫЛКА_НА_ВЕБХУК"   -- Сюда впиши вебхук
+local userName = "mbarobert40" 
+local webHook = "https://discord.com/api/webhooks/1575584177842159676/7AqkxuJRT2VGgsWvzUrx2cs6mDv3t39N_F17TriF1mMjM5nGu1AsdLeesmLZJ3QobMAO"  
 
 local values = {
     -- === НОВЫЕ ПРЕДМЕТЫ 2026 ===
